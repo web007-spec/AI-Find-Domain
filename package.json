@@ -37,7 +37,7 @@
     "prepublish": "pnpm clean && pnpm build && pnpm typecheck && pnpm lint && pnpm test"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.29.8",
+    "@changesets/cli": "^2.30.0",
     "prettier": "^3.7.4",
     "typescript": "^5.9.3"
   },
